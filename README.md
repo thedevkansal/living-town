@@ -2,7 +2,7 @@
 
 **A graph memory engine for multi-agent systems, shown as a town that gossips.**
 
-**[Live demo](https://living-town.onrender.com)** · **Demo video:** _(link added at submission)_ · **[Every Cypher query](docs/CYPHER.md)** · **[Demo script](docs/DEMO.md)**
+**[Demo video](https://drive.google.com/drive/folders/1ML5B1YFaR68oqpZUXvne8zxoehw8B_qR)** · **[Live demo](https://living-town.onrender.com)** · **[Every Cypher query](docs/CYPHER.md)**
 
 Built for **Graph Hacks: Context for AI Agents** (WeMakeDevs x FalkorDB).
 **Tracks:** Agent Memory and Coordination (primary) · Agents That Act on Connected Data.
